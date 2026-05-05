@@ -1,0 +1,8 @@
+x-apple-ql-id://E0E4CFD9-C797-406D-A28D-8C122C7012DB/x-apple-ql-magic/436E4CC5-594B-4A6A-9256-DBBD27ED6DE1.png	images/lab_8/lab_8_img_01.png
+x-apple-ql-id://CBE3782A-1733-4CCF-AA61-51CE4C0D771C/x-apple-ql-magic/7AE7E472-78C9-48A8-A873-51BEC45321F1.png	images/lab_8/lab_8_img_02.png
+x-apple-ql-id://63CF549E-D282-4B26-8DC5-75E7E7925FED/x-apple-ql-magic/407BE8FE-48E0-43D7-B38A-14C327918280.png	images/lab_8/lab_8_img_03.png
+x-apple-ql-id://A0BB68F3-5F6B-440E-87CE-504CEF13E811/x-apple-ql-magic/E9947619-2298-441D-9D31-FBF4FED0F488.png	images/lab_8/lab_8_img_04.png
+x-apple-ql-id://DD156600-B803-4045-952C-FECB0AF66FFD/x-apple-ql-magic/26E12797-C443-4F91-A69F-A499070E5188.pdf	images/lab_8/lab_8_img_05.pdf
+x-apple-ql-id://11426CCB-68B5-4BDA-ADDD-70636FC9E60D/x-apple-ql-magic/19DCA932-86FE-4E15-B261-183064558400.png	images/lab_8/lab_8_img_06.png
+x-apple-ql-id://4EB8DFA9-2F4B-4ACD-B3BC-3BD14C8720A3/x-apple-ql-magic/196F4A7C-6345-44BF-A5C7-8192E38201E1.png	images/lab_8/lab_8_img_07.png
+x-apple-ql-id://028FFFC2-42DD-4A90-97E5-28302E956222/x-apple-ql-magic/668C54A0-BF27-4E1B-8024-71BBA1BAFE3E.png	images/lab_8/lab_8_img_08.png
